@@ -234,7 +234,7 @@ development guidelines.
 
 <p>
 Documentation for the METS toolkit API is
-<a href="doc">available</a>.
+<a href="https://web.archive.org/web/20170211101538/http://hul.harvard.edu/mets/doc">available</a>.
 </p>
 
 <a class="name" name="todo">
@@ -276,17 +276,4 @@ Last updated 2007-07-16
 
      ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
      SECTION 108(a)(3)).
--->
-<!--
-playback timings (ms):
-  LoadShardBlock: 479.182 (3)
-  exclusion.robots: 0.908
-  captures_list: 528.097
-  load_resource: 344.66 (2)
-  exclusion.robots.policy: 0.878
-  PetaboxLoader3.resolve: 230.53 (2)
-  CDXLines.iter: 19.967 (3)
-  PetaboxLoader3.datanode: 486.609 (5)
-  esindex: 0.019
-  RedisCDXSource: 3.759
 -->
